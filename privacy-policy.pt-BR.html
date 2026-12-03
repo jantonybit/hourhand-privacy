@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade · HourHand</title>
+<style>
+    body { margin: 0; background: #f5f7fb; color: #1b2433; font-family: "Segoe UI", Tahoma, Arial, sans-serif; font-size: 15px; line-height: 1.65; }
+    .page { max-width: 780px; margin: 0 auto; padding: 36px 24px 60px; }
+    h1 { font-size: 28px; margin: 0 0 4px; }
+    .meta { color: #5c6a80; font-size: 13px; margin-bottom: 26px; }
+    h2 { font-size: 19px; margin: 30px 0 8px; border-bottom: 1px solid #dbe2ee; padding-bottom: 6px; }
+    code { background: #eef1f7; border-radius: 4px; padding: 1px 6px; font-family: Consolas, monospace; font-size: 13px; }
+    ul { margin: 8px 0 8px 22px; padding: 0; }
+    li { margin: 5px 0; }
+    .card { background: #ffffff; border: 1px solid #dbe2ee; border-radius: 12px; padding: 16px 20px; margin: 14px 0; }
+    a { color: #2f5fe0; }
+    .footer { margin-top: 40px; font-size: 12px; color: #7a879b; text-align: center; }
+</style>
+</head>
+<body>
+<div class="page">
+
+    <h1>Política de Privacidade — HourHand</h1>
+    <div class="meta">Última atualização: 3 de dezembro de 2026 · Publicado por Jantonybit</div>
+
+    <p>
+        O HourHand é um aplicativo de relógio para Windows com relógio mundial, alarmes,
+        cronômetro e vários temporizadores. Esta política explica, de forma simples,
+        como o HourHand trata informações.
+    </p>
+
+    <h2>1. Resumo em uma frase</h2>
+    <div class="card">
+        O HourHand <strong>não coleta, não transmite e não compartilha nenhum dado pessoal</strong>.
+        Ele funciona 100% offline e tudo o que você cria fica somente no seu computador.
+    </div>
+
+    <h2>2. Dados que o aplicativo coleta</h2>
+    <p>Nenhum. O HourHand não possui:</p>
+    <ul>
+        <li>cadastro, login ou conta de usuário;</li>
+        <li>anúncios ou rastreadores;</li>
+        <li>telemetria ou ferramentas de análise;</li>
+        <li>acesso à internet para enviar dados.</li>
+    </ul>
+
+    <h2>3. Dados armazenados no seu dispositivo</h2>
+    <p>
+        As preferências, alarmes, temporizadores, cidades do relógio mundial e os manuais
+        ficam gravados apenas neste computador, na pasta:
+    </p>
+    <p><code>%LocalAppData%\HourHand</code></p>
+    <table>
+        <tr><td><code>settings.json</code></td><td>preferências, idioma, tema, atalhos de teclado e cidades do relógio mundial</td></tr>
+        <tr><td><code>alarms.json</code></td><td>alarmes criados</td></tr>
+        <tr><td><code>timers.json</code></td><td>temporizadores criados e o estado de cada um</td></tr>
+        <tr><td><code>sounds\</code></td><td>toques sonoros gerados pelo próprio aplicativo</td></tr>
+        <tr><td><code>manual\</code></td><td>cópias do manual do usuário em HTML</td></tr>
+        <tr><td><code>crash.log</code></td><td>registro técnico local, criado somente se ocorrer uma falha, para ajudar no suporte — permanece no seu computador</td></tr>
+    </table>
+    <p>
+        Esses arquivos não saem do dispositivo. Você pode apagá-los a qualquer momento,
+        individualmente ou pela pasta inteira, sem perder nada além das configurações do app.
+    </p>
+
+    <h2>4. Conexões com a internet</h2>
+    <p>
+        O relógio mundial usa a base de fusos horários do próprio Windows — não há consulta
+        a serviços online. O aplicativo se conecta à internet apenas em duas situações,
+        sempre por ação sua:
+    </p>
+    <ul>
+        <li>quando você usa o botão <strong>Outros aplicativos do desenvolvedor</strong>, que abre a página do publicador na Microsoft Store;</li>
+        <li>quando você usa <strong>Abrir manual no navegador</strong>, que abre um arquivo local no seu navegador.</li>
+    </ul>
+
+    <h2>5. Permissões e recursos do Windows</h2>
+    <ul>
+        <li><strong>Execução em confiança total</strong> (<code>runFullTrust</code>): necessária para um aplicativo de desktop com janela própria e bandeja do sistema.</li>
+        <li><strong>Inicialização com o Windows</strong> (opcional, desativada por padrão): usa a tarefa de inicialização do pacote MSIX ou uma entrada em <code>HKEY_CURRENT_USER\...\Run</code> quando executado portátil.</li>
+        <li><strong>Bandeja do sistema</strong>: para manter o app acessível em segundo plano.</li>
+    </ul>
+    <p>
+        Nenhuma permissão dá acesso a câmera, microfone, localização, contatos, mensagens
+        ou arquivos pessoais.
+    </p>
+
+    <h2>6. Crianças</h2>
+    <p>
+        O HourHand não direciona conteúdo a crianças e não coleta dados de nenhum usuário,
+        independentemente da idade. O aplicativo é classificado para todos os públicos.
+    </p>
+
+    <h2>7. Alterações nesta política</h2>
+    <p>
+        Mudanças nesta política serão publicadas nesta mesma página, com a data de
+        atualização no topo. Mudanças relevantes também podem ser indicadas nas notas
+        de versão na Microsoft Store.
+    </p>
+
+    <h2>8. Contato</h2>
+    <p>
+        Dúvidas sobre esta política ou sobre o aplicativo podem ser enviadas para:
+        <strong>jantonybit@gmail.com</strong> ou pela página do publicador na Microsoft Store
+        (publicador <strong>Jantonybit</strong>).
+    </p>
+
+    <div class="footer">HourHand © 2026 Jantonybit · Distribuído sob licença MIT</div>
+</div>
+</body>
+</html>
